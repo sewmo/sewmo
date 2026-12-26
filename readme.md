@@ -1,8 +1,8 @@
 # Hello, I'm Sewmo ✌️
 ## About:
-From Romania with interest in low level programming, networking, and Linux.  
+From Romania with interest in low level programming, networking, Linux and cybersecurity. 
 
-I only use LLMs as a documentation tool, and occassionally for README markdowns.
+Projects without a Claude co-author are fully written by me.
 
 You can find out more about me here:
 ### [Personal Website](https://sewmo.github.io)
