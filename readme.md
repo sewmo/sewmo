@@ -1,10 +1,8 @@
 # Hello, I'm Sewmo ✌️
 ## About:
-Teenager from Romania with interest in low level programming, networking, and Linux.  
+From Romania with interest in low level programming, networking, and Linux.  
 
-I only use LLMs as a documentation tool.  
-
-Everything in my projects is written by me, including the README markdowns.  
+I only use LLMs as a documentation tool, and occassionally for README markdowns.
 
 You can find out more about me here:
 ### [Personal Website](https://sewmo.github.io)
