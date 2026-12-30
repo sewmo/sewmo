@@ -19,6 +19,8 @@ Many of my other repositories are small programs I wrote while learning.
 
 Projects without a Claude co-author are fully written by me.
 
+I'm transparent about my AI usage. Contributions made by me and those assisted or created by AI are clearly distinguished. Same with my projects.
+
 ## Languages, tools and frameworks
 
 [![My Skills](https://skillicons.dev/icons?i=linux,bash,docker,grafana,neovim,c,cpp,html,css)](https://skillicons.dev)
